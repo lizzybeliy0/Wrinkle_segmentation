@@ -1,0 +1,40 @@
+.venv/
+venv/
+env/
+
+# cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# datasets
+data/
+
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# results of experiments and logs
+results/
+runs/
+logs/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+.idea/
+
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
